@@ -4,7 +4,7 @@ pipeline {
 
     tools{
 
-        jdk 'jdk-27' 
+        jdk 'jdk27' 
 
     }
  
